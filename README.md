@@ -61,3 +61,4 @@
 | 59 | [Thousand Separator](./LeetCode/Easy/Thousand%20Separator) | [LeetCode](https://leetcode.com/problems/thousand-separator/) | Easy | 31 Oct 2026 | 09:47 pm |
 | 60 | [Recyclable and Low Fat Products](./LeetCode/Easy/Recyclable%20and%20Low%20Fat%20Products) | [LeetCode](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | 07 Dec 2026 | 08:26 pm |
 | 61 | [Find Customer Referee](./LeetCode/Easy/Find%20Customer%20Referee) | [LeetCode](https://leetcode.com/problems/find-customer-referee/) | Easy | 07 Dec 2026 | 08:31 pm |
+| 62 | [Big Countries](./LeetCode/Easy/Big%20Countries) | [LeetCode](https://leetcode.com/problems/big-countries/) | Easy | 07 Dec 2026 | 08:34 pm |
