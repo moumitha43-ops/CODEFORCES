@@ -59,3 +59,4 @@
 | 57 | [First Letter to Appear Twice](./LeetCode/Easy/First%20Letter%20to%20Appear%20Twice) | [LeetCode](https://leetcode.com/problems/first-letter-to-appear-twice/) | Easy | 30 Oct 2026 | 05:30 pm |
 | 58 | [Two Out of Three](./LeetCode/Easy/Two%20Out%20of%20Three) | [LeetCode](https://leetcode.com/problems/two-out-of-three/) | Easy | 30 Oct 2026 | 05:56 pm |
 | 59 | [Thousand Separator](./LeetCode/Easy/Thousand%20Separator) | [LeetCode](https://leetcode.com/problems/thousand-separator/) | Easy | 31 Oct 2026 | 09:47 pm |
+| 60 | [Recyclable and Low Fat Products](./LeetCode/Easy/Recyclable%20and%20Low%20Fat%20Products) | [LeetCode](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | 07 Dec 2026 | 08:26 pm |
