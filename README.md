@@ -69,3 +69,4 @@
 | 67 | [Rising Temperature](./LeetCode/Easy/Rising%20Temperature) | [LeetCode](https://leetcode.com/problems/rising-temperature/) | Easy | 09 Dec 2026 | 09:40 am |
 | 68 | [Average Time of Process per Machine](./LeetCode/Easy/Average%20Time%20of%20Process%20per%20Machine) | [LeetCode](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | 09 Dec 2026 | 10:19 am |
 | 69 | [Employee Bonus](./LeetCode/Easy/Employee%20Bonus) | [LeetCode](https://leetcode.com/problems/employee-bonus/) | Easy | 09 Dec 2026 | 10:27 am |
+| 70 | [Students and Examinations](./LeetCode/Easy/Students%20and%20Examinations) | [LeetCode](https://leetcode.com/problems/students-and-examinations/) | Easy | 09 Dec 2026 | 11:19 am |
