@@ -65,3 +65,4 @@
 | 63 | [Article Views I](./LeetCode/Easy/Article%20Views%20I) | [LeetCode](https://leetcode.com/problems/article-views-i/) | Easy | 07 Dec 2026 | 08:41 pm |
 | 64 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 07 Dec 2026 | 08:46 pm |
 | 65 | [Replace Employee ID With The Unique Identifier](./LeetCode/Easy/Replace%20Employee%20ID%20With%20The%20Unique%20Identifier) | [LeetCode](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | 09 Dec 2026 | 09:06 am |
+| 66 | [Customer Who Visited but Did Not Make Any Transactions](./LeetCode/Easy/Customer%20Who%20Visited%20but%20Did%20Not%20Make%20Any%20Transactions) | [LeetCode](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | 09 Dec 2026 | 09:29 am |
