@@ -67,3 +67,4 @@
 | 65 | [Replace Employee ID With The Unique Identifier](./LeetCode/Easy/Replace%20Employee%20ID%20With%20The%20Unique%20Identifier) | [LeetCode](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | 09 Dec 2026 | 09:06 am |
 | 66 | [Customer Who Visited but Did Not Make Any Transactions](./LeetCode/Easy/Customer%20Who%20Visited%20but%20Did%20Not%20Make%20Any%20Transactions) | [LeetCode](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | 09 Dec 2026 | 09:29 am |
 | 67 | [Rising Temperature](./LeetCode/Easy/Rising%20Temperature) | [LeetCode](https://leetcode.com/problems/rising-temperature/) | Easy | 09 Dec 2026 | 09:40 am |
+| 68 | [Average Time of Process per Machine](./LeetCode/Easy/Average%20Time%20of%20Process%20per%20Machine) | [LeetCode](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | 09 Dec 2026 | 10:19 am |

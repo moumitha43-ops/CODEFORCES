@@ -1,11 +1,11 @@
 {
-  "totalSolved": 67,
+  "totalSolved": 68,
   "currentStreak": 1,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-09",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 31,
+    "easy": 32,
     "medium": 24,
     "hard": 1,
     "basic": 11
@@ -77,7 +77,8 @@
     "LeetCode_Invalid_Tweets": true,
     "LeetCode_Replace_Employee_ID_With_The_Unique_Identifier": true,
     "LeetCode_Customer_Who_Visited_but_Did_Not_Make_Any_Transactions": true,
-    "LeetCode_Rising_Temperature": true
+    "LeetCode_Rising_Temperature": true,
+    "LeetCode_Average_Time_of_Process_per_Machine": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -113,11 +114,12 @@
     "2026-10-30": 2,
     "2026-10-31": 1,
     "2026-12-07": 5,
-    "2026-12-09": 3
+    "2026-12-09": 4
   },
   "todayProblems": [
     "Replace Employee ID With The Unique Identifier",
     "Customer Who Visited but Did Not Make Any Transactions",
-    "Rising Temperature"
+    "Rising Temperature",
+    "Average Time of Process per Machine"
   ]
 }
