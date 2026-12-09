@@ -71,3 +71,4 @@
 | 69 | [Employee Bonus](./LeetCode/Easy/Employee%20Bonus) | [LeetCode](https://leetcode.com/problems/employee-bonus/) | Easy | 09 Dec 2026 | 10:27 am |
 | 70 | [Students and Examinations](./LeetCode/Easy/Students%20and%20Examinations) | [LeetCode](https://leetcode.com/problems/students-and-examinations/) | Easy | 09 Dec 2026 | 11:19 am |
 | 71 | [Managers with at Least 5 Direct Reports](./LeetCode/Medium/Managers%20with%20at%20Least%205%20Direct%20Reports) | [LeetCode](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | 09 Dec 2026 | 11:36 am |
+| 72 | [Confirmation Rate](./LeetCode/Medium/Confirmation%20Rate) | [LeetCode](https://leetcode.com/problems/confirmation-rate/) | Medium | 09 Dec 2026 | 11:51 am |
