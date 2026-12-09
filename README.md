@@ -73,3 +73,4 @@
 | 71 | [Managers with at Least 5 Direct Reports](./LeetCode/Medium/Managers%20with%20at%20Least%205%20Direct%20Reports) | [LeetCode](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | 09 Dec 2026 | 11:36 am |
 | 72 | [Confirmation Rate](./LeetCode/Medium/Confirmation%20Rate) | [LeetCode](https://leetcode.com/problems/confirmation-rate/) | Medium | 09 Dec 2026 | 11:51 am |
 | 73 | [Delete Duplicate Emails](./LeetCode/Easy/Delete%20Duplicate%20Emails) | [LeetCode](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | 09 Dec 2026 | 12:01 pm |
+| 74 | [Not Boring Movies](./LeetCode/Easy/Not%20Boring%20Movies) | [LeetCode](https://leetcode.com/problems/not-boring-movies/) | Easy | 09 Dec 2026 | 03:00 pm |
