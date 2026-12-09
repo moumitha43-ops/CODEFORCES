@@ -1,11 +1,11 @@
 {
-  "totalSolved": 72,
+  "totalSolved": 73,
   "currentStreak": 1,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-09",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
-    "easy": 34,
+    "easy": 35,
     "medium": 26,
     "hard": 1,
     "basic": 11
@@ -82,7 +82,8 @@
     "LeetCode_Employee_Bonus": true,
     "LeetCode_Students_and_Examinations": true,
     "LeetCode_Managers_with_at_Least_5_Direct_Reports": true,
-    "LeetCode_Confirmation_Rate": true
+    "LeetCode_Confirmation_Rate": true,
+    "LeetCode_Delete_Duplicate_Emails": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -118,7 +119,7 @@
     "2026-10-30": 2,
     "2026-10-31": 1,
     "2026-12-07": 5,
-    "2026-12-09": 8
+    "2026-12-09": 9
   },
   "todayProblems": [
     "Replace Employee ID With The Unique Identifier",
@@ -128,6 +129,7 @@
     "Employee Bonus",
     "Students and Examinations",
     "Managers with at Least 5 Direct Reports",
-    "Confirmation Rate"
+    "Confirmation Rate",
+    "Delete Duplicate Emails"
   ]
 }
