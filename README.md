@@ -64,3 +64,4 @@
 | 62 | [Big Countries](./LeetCode/Easy/Big%20Countries) | [LeetCode](https://leetcode.com/problems/big-countries/) | Easy | 07 Dec 2026 | 08:34 pm |
 | 63 | [Article Views I](./LeetCode/Easy/Article%20Views%20I) | [LeetCode](https://leetcode.com/problems/article-views-i/) | Easy | 07 Dec 2026 | 08:41 pm |
 | 64 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 07 Dec 2026 | 08:46 pm |
+| 65 | [Replace Employee ID With The Unique Identifier](./LeetCode/Easy/Replace%20Employee%20ID%20With%20The%20Unique%20Identifier) | [LeetCode](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | 09 Dec 2026 | 09:06 am |

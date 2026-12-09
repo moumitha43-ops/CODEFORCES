@@ -1,11 +1,11 @@
 {
-  "totalSolved": 64,
+  "totalSolved": 65,
   "currentStreak": 1,
   "maxStreak": 8,
-  "lastSyncDate": "2026-12-07",
-  "todayCount": 5,
+  "lastSyncDate": "2026-12-09",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 28,
+    "easy": 29,
     "medium": 24,
     "hard": 1,
     "basic": 11
@@ -74,7 +74,8 @@
     "LeetCode_Find_Customer_Referee": true,
     "LeetCode_Big_Countries": true,
     "LeetCode_Article_Views_I": true,
-    "LeetCode_Invalid_Tweets": true
+    "LeetCode_Invalid_Tweets": true,
+    "LeetCode_Replace_Employee_ID_With_The_Unique_Identifier": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -109,13 +110,10 @@
     "2026-10-25": 1,
     "2026-10-30": 2,
     "2026-10-31": 1,
-    "2026-12-07": 5
+    "2026-12-07": 5,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "Recyclable and Low Fat Products",
-    "Find Customer Referee",
-    "Big Countries",
-    "Article Views I",
-    "Invalid Tweets"
+    "Replace Employee ID With The Unique Identifier"
   ]
 }
