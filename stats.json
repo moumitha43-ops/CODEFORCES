@@ -1,12 +1,12 @@
 {
-  "totalSolved": 84,
+  "totalSolved": 85,
   "currentStreak": 2,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 10,
+  "todayCount": 11,
   "difficultyCounts": {
     "easy": 44,
-    "medium": 28,
+    "medium": 29,
     "hard": 1,
     "basic": 11
   },
@@ -94,7 +94,8 @@
     "LeetCode_Classes_With_at_Least_5_Students": true,
     "LeetCode_Second_Highest_Salary": true,
     "LeetCode_Employees_Whose_Manager_Left_the_Company": true,
-    "LeetCode_Biggest_Single_Number": true
+    "LeetCode_Biggest_Single_Number": true,
+    "LeetCode_Customers_Who_Bought_All_Products": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -131,7 +132,7 @@
     "2026-10-31": 1,
     "2026-12-07": 5,
     "2026-12-09": 10,
-    "2026-12-10": 10
+    "2026-12-10": 11
   },
   "todayProblems": [
     "Average Selling Price",
@@ -143,6 +144,7 @@
     "Classes With at Least 5 Students",
     "Second Highest Salary",
     "Employees Whose Manager Left the Company",
-    "Biggest Single Number"
+    "Biggest Single Number",
+    "Customers Who Bought All Products"
   ]
 }

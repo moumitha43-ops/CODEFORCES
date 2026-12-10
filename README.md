@@ -84,3 +84,4 @@
 | 82 | [Second Highest Salary](./LeetCode/Medium/Second%20Highest%20Salary) | [LeetCode](https://leetcode.com/problems/second-highest-salary/) | Medium | 10 Dec 2026 | 12:08 pm |
 | 83 | [Employees Whose Manager Left the Company](./LeetCode/Easy/Employees%20Whose%20Manager%20Left%20the%20Company) | [LeetCode](https://leetcode.com/problems/employees-whose-manager-left-the-company/) | Easy | 10 Dec 2026 | 03:49 pm |
 | 84 | [Biggest Single Number](./LeetCode/Easy/Biggest%20Single%20Number) | [LeetCode](https://leetcode.com/problems/biggest-single-number/) | Easy | 10 Dec 2026 | 04:02 pm |
+| 85 | [Customers Who Bought All Products](./LeetCode/Medium/Customers%20Who%20Bought%20All%20Products) | [LeetCode](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | 10 Dec 2026 | 04:15 pm |
