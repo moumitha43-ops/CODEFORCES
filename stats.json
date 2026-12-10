@@ -1,11 +1,11 @@
 {
-  "totalSolved": 80,
+  "totalSolved": 81,
   "currentStreak": 2,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
-    "easy": 41,
+    "easy": 42,
     "medium": 27,
     "hard": 1,
     "basic": 11
@@ -90,7 +90,8 @@
     "LeetCode_Queries_Quality_and_Percentage": true,
     "LeetCode_Monthly_Transactions_I": true,
     "LeetCode_Number_of_Unique_Subjects_Taught_by_Each_Teacher": true,
-    "LeetCode_User_Activity_for_the_Past_30_Days_I": true
+    "LeetCode_User_Activity_for_the_Past_30_Days_I": true,
+    "LeetCode_Classes_With_at_Least_5_Students": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -127,7 +128,7 @@
     "2026-10-31": 1,
     "2026-12-07": 5,
     "2026-12-09": 10,
-    "2026-12-10": 6
+    "2026-12-10": 7
   },
   "todayProblems": [
     "Average Selling Price",
@@ -135,6 +136,7 @@
     "Queries Quality and Percentage",
     "Monthly Transactions I",
     "Number of Unique Subjects Taught by Each Teacher",
-    "User Activity for the Past 30 Days I"
+    "User Activity for the Past 30 Days I",
+    "Classes With at Least 5 Students"
   ]
 }
