@@ -78,3 +78,4 @@
 | 76 | [Project Employees I](./LeetCode/Easy/Project%20Employees%20I) | [LeetCode](https://leetcode.com/problems/project-employees-i/) | Easy | 10 Dec 2026 | 09:29 am |
 | 77 | [Queries Quality and Percentage](./LeetCode/Easy/Queries%20Quality%20and%20Percentage) | [LeetCode](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | 10 Dec 2026 | 09:46 am |
 | 78 | [Monthly Transactions I](./LeetCode/Medium/Monthly%20Transactions%20I) | [LeetCode](https://leetcode.com/problems/monthly-transactions-i/) | Medium | 10 Dec 2026 | 10:17 am |
+| 79 | [Number of Unique Subjects Taught by Each Teacher](./LeetCode/Easy/Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher) | [LeetCode](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | 10 Dec 2026 | 11:19 am |
