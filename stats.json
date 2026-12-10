@@ -1,11 +1,11 @@
 {
-  "totalSolved": 76,
+  "totalSolved": 77,
   "currentStreak": 2,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 38,
+    "easy": 39,
     "medium": 26,
     "hard": 1,
     "basic": 11
@@ -86,7 +86,8 @@
     "LeetCode_Delete_Duplicate_Emails": true,
     "LeetCode_Not_Boring_Movies": true,
     "LeetCode_Average_Selling_Price": true,
-    "LeetCode_Project_Employees_I": true
+    "LeetCode_Project_Employees_I": true,
+    "LeetCode_Queries_Quality_and_Percentage": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -123,10 +124,11 @@
     "2026-10-31": 1,
     "2026-12-07": 5,
     "2026-12-09": 10,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "todayProblems": [
     "Average Selling Price",
-    "Project Employees I"
+    "Project Employees I",
+    "Queries Quality and Percentage"
   ]
 }

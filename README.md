@@ -76,3 +76,4 @@
 | 74 | [Not Boring Movies](./LeetCode/Easy/Not%20Boring%20Movies) | [LeetCode](https://leetcode.com/problems/not-boring-movies/) | Easy | 09 Dec 2026 | 03:00 pm |
 | 75 | [Average Selling Price](./LeetCode/Easy/Average%20Selling%20Price) | [LeetCode](https://leetcode.com/problems/average-selling-price/) | Easy | 10 Dec 2026 | 09:14 am |
 | 76 | [Project Employees I](./LeetCode/Easy/Project%20Employees%20I) | [LeetCode](https://leetcode.com/problems/project-employees-i/) | Easy | 10 Dec 2026 | 09:29 am |
+| 77 | [Queries Quality and Percentage](./LeetCode/Easy/Queries%20Quality%20and%20Percentage) | [LeetCode](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | 10 Dec 2026 | 09:46 am |
