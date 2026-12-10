@@ -81,3 +81,4 @@
 | 79 | [Number of Unique Subjects Taught by Each Teacher](./LeetCode/Easy/Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher) | [LeetCode](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | 10 Dec 2026 | 11:19 am |
 | 80 | [User Activity for the Past 30 Days I](./LeetCode/Easy/User%20Activity%20for%20the%20Past%2030%20Days%20I) | [LeetCode](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | 10 Dec 2026 | 11:30 am |
 | 81 | [Classes With at Least 5 Students](./LeetCode/Easy/Classes%20With%20at%20Least%205%20Students) | [LeetCode](https://leetcode.com/problems/classes-with-at-least-5-students/) | Easy | 10 Dec 2026 | 11:43 am |
+| 82 | [Second Highest Salary](./LeetCode/Medium/Second%20Highest%20Salary) | [LeetCode](https://leetcode.com/problems/second-highest-salary/) | Medium | 10 Dec 2026 | 12:08 pm |
