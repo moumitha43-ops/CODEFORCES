@@ -1,11 +1,11 @@
 {
-  "totalSolved": 74,
-  "currentStreak": 1,
+  "totalSolved": 75,
+  "currentStreak": 2,
   "maxStreak": 8,
-  "lastSyncDate": "2026-12-09",
-  "todayCount": 10,
+  "lastSyncDate": "2026-12-10",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 36,
+    "easy": 37,
     "medium": 26,
     "hard": 1,
     "basic": 11
@@ -84,7 +84,8 @@
     "LeetCode_Managers_with_at_Least_5_Direct_Reports": true,
     "LeetCode_Confirmation_Rate": true,
     "LeetCode_Delete_Duplicate_Emails": true,
-    "LeetCode_Not_Boring_Movies": true
+    "LeetCode_Not_Boring_Movies": true,
+    "LeetCode_Average_Selling_Price": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -120,18 +121,10 @@
     "2026-10-30": 2,
     "2026-10-31": 1,
     "2026-12-07": 5,
-    "2026-12-09": 10
+    "2026-12-09": 10,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "Replace Employee ID With The Unique Identifier",
-    "Customer Who Visited but Did Not Make Any Transactions",
-    "Rising Temperature",
-    "Average Time of Process per Machine",
-    "Employee Bonus",
-    "Students and Examinations",
-    "Managers with at Least 5 Direct Reports",
-    "Confirmation Rate",
-    "Delete Duplicate Emails",
-    "Not Boring Movies"
+    "Average Selling Price"
   ]
 }
