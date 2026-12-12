@@ -1,11 +1,11 @@
 {
-  "totalSolved": 86,
-  "currentStreak": 3,
+  "totalSolved": 87,
+  "currentStreak": 4,
   "maxStreak": 8,
-  "lastSyncDate": "2026-12-11",
+  "lastSyncDate": "2026-12-12",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 45,
+    "easy": 46,
     "medium": 29,
     "hard": 1,
     "basic": 11
@@ -96,7 +96,8 @@
     "LeetCode_Employees_Whose_Manager_Left_the_Company": true,
     "LeetCode_Biggest_Single_Number": true,
     "LeetCode_Customers_Who_Bought_All_Products": true,
-    "LeetCode_The_Number_of_Employees_Which_Report_to_Each_Employee": true
+    "LeetCode_The_Number_of_Employees_Which_Report_to_Each_Employee": true,
+    "LeetCode_Check_if_Numbers_Are_Ascending_in_a_Sentence": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -134,9 +135,10 @@
     "2026-12-07": 5,
     "2026-12-09": 10,
     "2026-12-10": 11,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
   },
   "todayProblems": [
-    "The Number of Employees Which Report to Each Employee"
+    "Check if Numbers Are Ascending in a Sentence"
   ]
 }

@@ -86,3 +86,4 @@
 | 84 | [Biggest Single Number](./LeetCode/Easy/Biggest%20Single%20Number) | [LeetCode](https://leetcode.com/problems/biggest-single-number/) | Easy | 10 Dec 2026 | 04:02 pm |
 | 85 | [Customers Who Bought All Products](./LeetCode/Medium/Customers%20Who%20Bought%20All%20Products) | [LeetCode](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | 10 Dec 2026 | 04:15 pm |
 | 86 | [The Number of Employees Which Report to Each Employee](./LeetCode/Easy/The%20Number%20of%20Employees%20Which%20Report%20to%20Each%20Employee) | [LeetCode](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | Easy | 11 Dec 2026 | 09:33 am |
+| 87 | [Check if Numbers Are Ascending in a Sentence](./LeetCode/Easy/Check%20if%20Numbers%20Are%20Ascending%20in%20a%20Sentence) | [LeetCode](https://leetcode.com/problems/check-if-numbers-are-ascending-in-a-sentence/) | Easy | 12 Dec 2026 | 12:30 pm |
