@@ -88,3 +88,4 @@
 | 86 | [The Number of Employees Which Report to Each Employee](./LeetCode/Easy/The%20Number%20of%20Employees%20Which%20Report%20to%20Each%20Employee) | [LeetCode](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | Easy | 11 Dec 2026 | 09:33 am |
 | 87 | [Check if Numbers Are Ascending in a Sentence](./LeetCode/Easy/Check%20if%20Numbers%20Are%20Ascending%20in%20a%20Sentence) | [LeetCode](https://leetcode.com/problems/check-if-numbers-are-ascending-in-a-sentence/) | Easy | 12 Dec 2026 | 12:30 pm |
 | 88 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 09:58 pm |
+| 89 | [Power of Three](./LeetCode/Easy/Power%20of%20Three) | [LeetCode](https://leetcode.com/problems/power-of-three/) | Easy | 13 Dec 2026 | 10:20 pm |
