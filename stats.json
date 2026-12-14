@@ -1,12 +1,12 @@
 {
-  "totalSolved": 90,
+  "totalSolved": 91,
   "currentStreak": 6,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 48,
-    "medium": 30,
+    "medium": 31,
     "hard": 1,
     "basic": 11
   },
@@ -100,7 +100,8 @@
     "LeetCode_Check_if_Numbers_Are_Ascending_in_a_Sentence": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Power_of_Three": true,
-    "LeetCode_Find_the_Minimum_Area_to_Cover_All_Ones_I": true
+    "LeetCode_Find_the_Minimum_Area_to_Cover_All_Ones_I": true,
+    "LeetCode_Sender_With_Largest_Word_Count": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -141,9 +142,10 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 2,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "todayProblems": [
-    "Find the Minimum Area to Cover All Ones I"
+    "Find the Minimum Area to Cover All Ones I",
+    "Sender With Largest Word Count"
   ]
 }
