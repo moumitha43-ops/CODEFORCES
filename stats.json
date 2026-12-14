@@ -1,12 +1,12 @@
 {
-  "totalSolved": 89,
-  "currentStreak": 5,
+  "totalSolved": 90,
+  "currentStreak": 6,
   "maxStreak": 8,
-  "lastSyncDate": "2026-12-13",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-14",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 48,
-    "medium": 29,
+    "medium": 30,
     "hard": 1,
     "basic": 11
   },
@@ -99,7 +99,8 @@
     "LeetCode_The_Number_of_Employees_Which_Report_to_Each_Employee": true,
     "LeetCode_Check_if_Numbers_Are_Ascending_in_a_Sentence": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
-    "LeetCode_Power_of_Three": true
+    "LeetCode_Power_of_Three": true,
+    "LeetCode_Find_the_Minimum_Area_to_Cover_All_Ones_I": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -139,10 +140,10 @@
     "2026-12-10": 11,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 1
   },
   "todayProblems": [
-    "Replace All Digits with Characters",
-    "Power of Three"
+    "Find the Minimum Area to Cover All Ones I"
   ]
 }
