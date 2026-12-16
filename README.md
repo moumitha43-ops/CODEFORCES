@@ -93,3 +93,4 @@
 | 91 | [Sender With Largest Word Count](./LeetCode/Medium/Sender%20With%20Largest%20Word%20Count) | [LeetCode](https://leetcode.com/problems/sender-with-largest-word-count/) | Medium | 14 Dec 2026 | 09:54 pm |
 | 92 | [Time Needed to Buy Tickets](./LeetCode/Easy/Time%20Needed%20to%20Buy%20Tickets) | [LeetCode](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | 15 Dec 2026 | 08:45 pm |
 | 93 | [Find the Smallest Divisor Given a Threshold](./LeetCode/Medium/Find%20the%20Smallest%20Divisor%20Given%20a%20Threshold) | [LeetCode](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | Medium | 16 Dec 2026 | 11:41 am |
+| 94 | [Koko Eating Bananas](./LeetCode/Medium/Koko%20Eating%20Bananas) | [LeetCode](https://leetcode.com/problems/koko-eating-bananas/) | Medium | 16 Dec 2026 | 11:56 am |
