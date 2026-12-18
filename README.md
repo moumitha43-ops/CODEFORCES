@@ -97,3 +97,4 @@
 | 95 | [Capacity To Ship Packages Within D Days](./LeetCode/Medium/Capacity%20To%20Ship%20Packages%20Within%20D%20Days) | [LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | 16 Dec 2026 | 12:22 pm |
 | 96 | [Search a 2D Matrix](./LeetCode/Medium/Search%20a%202D%20Matrix) | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 17 Dec 2026 | 11:37 am |
 | 97 | [Find the K-th Character in String Game I](./LeetCode/Easy/Find%20the%20K-th%20Character%20in%20String%20Game%20I) | [LeetCode](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | Easy | 18 Dec 2026 | 04:04 pm |
+| 98 | [Divisor Game](./LeetCode/Easy/Divisor%20Game) | [LeetCode](https://leetcode.com/problems/divisor-game/) | Easy | 18 Dec 2026 | 08:16 pm |
