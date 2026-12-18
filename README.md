@@ -98,3 +98,4 @@
 | 96 | [Search a 2D Matrix](./LeetCode/Medium/Search%20a%202D%20Matrix) | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 17 Dec 2026 | 11:37 am |
 | 97 | [Find the K-th Character in String Game I](./LeetCode/Easy/Find%20the%20K-th%20Character%20in%20String%20Game%20I) | [LeetCode](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | Easy | 18 Dec 2026 | 04:04 pm |
 | 98 | [Divisor Game](./LeetCode/Easy/Divisor%20Game) | [LeetCode](https://leetcode.com/problems/divisor-game/) | Easy | 18 Dec 2026 | 08:16 pm |
+| 99 | [Longest Subarray of 1's After Deleting One Element](./LeetCode/Medium/Longest%20Subarray%20of%201's%20After%20Deleting%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | 18 Dec 2026 | 09:55 pm |

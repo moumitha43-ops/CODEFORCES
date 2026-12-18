@@ -1,12 +1,12 @@
 {
-  "totalSolved": 98,
+  "totalSolved": 99,
   "currentStreak": 10,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 51,
-    "medium": 35,
+    "medium": 36,
     "hard": 1,
     "basic": 11
   },
@@ -108,7 +108,8 @@
     "LeetCode_Capacity_To_Ship_Packages_Within_D_Days": true,
     "LeetCode_Search_a_2D_Matrix": true,
     "LeetCode_Find_the_K-th_Character_in_String_Game_I": true,
-    "LeetCode_Divisor_Game": true
+    "LeetCode_Divisor_Game": true,
+    "LeetCode_Longest_Subarray_of_1's_After_Deleting_One_Element": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -153,10 +154,11 @@
     "2026-12-15": 1,
     "2026-12-16": 3,
     "2026-12-17": 1,
-    "2026-12-18": 2
+    "2026-12-18": 3
   },
   "todayProblems": [
     "Find the K-th Character in String Game I",
-    "Divisor Game"
+    "Divisor Game",
+    "Longest Subarray of 1's After Deleting One Element"
   ]
 }
