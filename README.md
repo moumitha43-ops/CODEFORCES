@@ -99,3 +99,4 @@
 | 97 | [Find the K-th Character in String Game I](./LeetCode/Easy/Find%20the%20K-th%20Character%20in%20String%20Game%20I) | [LeetCode](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | Easy | 18 Dec 2026 | 04:04 pm |
 | 98 | [Divisor Game](./LeetCode/Easy/Divisor%20Game) | [LeetCode](https://leetcode.com/problems/divisor-game/) | Easy | 18 Dec 2026 | 08:16 pm |
 | 99 | [Longest Subarray of 1's After Deleting One Element](./LeetCode/Medium/Longest%20Subarray%20of%201's%20After%20Deleting%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | 18 Dec 2026 | 09:55 pm |
+| 100 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 09:40 am |
