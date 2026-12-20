@@ -1,12 +1,12 @@
 {
-  "totalSolved": 100,
-  "currentStreak": 11,
-  "maxStreak": 11,
-  "lastSyncDate": "2026-12-19",
+  "totalSolved": 101,
+  "currentStreak": 12,
+  "maxStreak": 12,
+  "lastSyncDate": "2026-12-20",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 52,
-    "medium": 36,
+    "medium": 37,
     "hard": 1,
     "basic": 11
   },
@@ -110,7 +110,8 @@
     "LeetCode_Find_the_K-th_Character_in_String_Game_I": true,
     "LeetCode_Divisor_Game": true,
     "LeetCode_Longest_Subarray_of_1's_After_Deleting_One_Element": true,
-    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
+    "LeetCode_Longest_Palindromic_Substring": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -156,9 +157,10 @@
     "2026-12-16": 3,
     "2026-12-17": 1,
     "2026-12-18": 3,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "Check If String Is a Prefix of Array"
+    "Longest Palindromic Substring"
   ]
 }
