@@ -101,3 +101,4 @@
 | 99 | [Longest Subarray of 1's After Deleting One Element](./LeetCode/Medium/Longest%20Subarray%20of%201's%20After%20Deleting%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | 18 Dec 2026 | 09:55 pm |
 | 100 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 09:40 am |
 | 101 | [Longest Palindromic Substring](./LeetCode/Medium/Longest%20Palindromic%20Substring) | [LeetCode](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | 20 Dec 2026 | 11:09 am |
+| 102 | [Total Character Score](./LeetCode/Easy/Total%20Character%20Score) | [LeetCode](https://leetcode.com/problems/total-character-score/) | Easy | 20 Dec 2026 | 10:16 pm |
