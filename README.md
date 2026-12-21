@@ -102,3 +102,4 @@
 | 100 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 09:40 am |
 | 101 | [Longest Palindromic Substring](./LeetCode/Medium/Longest%20Palindromic%20Substring) | [LeetCode](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | 20 Dec 2026 | 11:09 am |
 | 102 | [Total Character Score](./LeetCode/Easy/Total%20Character%20Score) | [LeetCode](https://leetcode.com/problems/total-character-score/) | Easy | 20 Dec 2026 | 10:16 pm |
+| 103 | [DFS of Graph](./GeeksForGeeks/Easy/DFS%20of%20Graph) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | 21 Dec 2026 | 02:47 pm |
