@@ -108,3 +108,4 @@
 | 106 | [Bellman Ford](./GeeksForGeeks/Medium/Bellman%20Ford) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1) | Medium | 23 Dec 2026 | 09:57 am |
 | 107 | [Floyd Warshall](./GeeksForGeeks/Medium/Floyd%20Warshall) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1) | Medium | 23 Dec 2026 | 11:15 am |
 | 108 | [Minimum Spanning Tree](./GeeksForGeeks/Medium/Minimum%20Spanning%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | 23 Dec 2026 | 12:31 pm |
+| 109 | [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) | [LeetCode](https://leetcode.com/problems/move-zeroes/) | Easy | 23 Dec 2026 | 09:52 pm |
