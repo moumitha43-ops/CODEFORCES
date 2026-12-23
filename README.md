@@ -106,3 +106,4 @@
 | 104 | [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | 21 Dec 2026 | 07:03 pm |
 | 105 | [Rotting Oranges](./LeetCode/Medium/Rotting%20Oranges) | [LeetCode](https://leetcode.com/problems/rotting-oranges/) | Medium | 22 Dec 2026 | 12:23 pm |
 | 106 | [Bellman Ford](./GeeksForGeeks/Medium/Bellman%20Ford) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1) | Medium | 23 Dec 2026 | 09:57 am |
+| 107 | [Floyd Warshall](./GeeksForGeeks/Medium/Floyd%20Warshall) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1) | Medium | 23 Dec 2026 | 11:15 am |
