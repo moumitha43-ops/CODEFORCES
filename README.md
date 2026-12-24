@@ -110,3 +110,4 @@
 | 108 | [Minimum Spanning Tree](./GeeksForGeeks/Medium/Minimum%20Spanning%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | 23 Dec 2026 | 12:31 pm |
 | 109 | [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) | [LeetCode](https://leetcode.com/problems/move-zeroes/) | Easy | 23 Dec 2026 | 09:52 pm |
 | 110 | [Kruskal's Algorithm](./GeeksForGeeks/Medium/Kruskal's%20Algorithm) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-spanning-tree-kruskals-algorithm/1) | Medium | 24 Dec 2026 | 09:41 am |
+| 111 | [Number of Operations to Make Network Connected](./LeetCode/Medium/Number%20of%20Operations%20to%20Make%20Network%20Connected) | [LeetCode](https://leetcode.com/problems/number-of-operations-to-make-network-connected/) | Medium | 24 Dec 2026 | 10:22 am |
