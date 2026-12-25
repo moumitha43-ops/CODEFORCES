@@ -1,11 +1,11 @@
 {
-  "totalSolved": 111,
-  "currentStreak": 16,
-  "maxStreak": 16,
-  "lastSyncDate": "2026-12-24",
-  "todayCount": 2,
+  "totalSolved": 112,
+  "currentStreak": 17,
+  "maxStreak": 17,
+  "lastSyncDate": "2026-12-25",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 55,
+    "easy": 56,
     "medium": 44,
     "hard": 1,
     "basic": 11
@@ -121,7 +121,8 @@
     "GeeksForGeeks_Minimum_Spanning_Tree": true,
     "LeetCode_Move_Zeroes": true,
     "GeeksForGeeks_Kruskal's_Algorithm": true,
-    "LeetCode_Number_of_Operations_to_Make_Network_Connected": true
+    "LeetCode_Number_of_Operations_to_Make_Network_Connected": true,
+    "LeetCode_Longest_Subsequence_With_Prime_Differences_I": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -172,10 +173,10 @@
     "2026-12-21": 2,
     "2026-12-22": 1,
     "2026-12-23": 4,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
   },
   "todayProblems": [
-    "Kruskal's Algorithm",
-    "Number of Operations to Make Network Connected"
+    "Longest Subsequence With Prime Differences I"
   ]
 }
