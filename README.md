@@ -113,3 +113,4 @@
 | 111 | [Number of Operations to Make Network Connected](./LeetCode/Medium/Number%20of%20Operations%20to%20Make%20Network%20Connected) | [LeetCode](https://leetcode.com/problems/number-of-operations-to-make-network-connected/) | Medium | 24 Dec 2026 | 10:22 am |
 | 112 | [Longest Subsequence With Prime Differences I](./LeetCode/Easy/Longest%20Subsequence%20With%20Prime%20Differences%20I) | [LeetCode](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | Easy | 25 Dec 2026 | 11:49 pm |
 | 113 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 03:43 pm |
+| 114 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 10:22 pm |
