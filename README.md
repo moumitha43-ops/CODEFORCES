@@ -115,3 +115,4 @@
 | 113 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 03:43 pm |
 | 114 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 10:22 pm |
 | 115 | [Construct the Rectangle](./LeetCode/Easy/Construct%20the%20Rectangle) | [LeetCode](https://leetcode.com/problems/construct-the-rectangle/) | Easy | 28 Dec 2026 | 09:54 pm |
+| 116 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 09:59 pm |

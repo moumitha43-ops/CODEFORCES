@@ -1,12 +1,12 @@
 {
-  "totalSolved": 115,
+  "totalSolved": 116,
   "currentStreak": 20,
   "maxStreak": 20,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 59,
-    "medium": 44,
+    "medium": 45,
     "hard": 1,
     "basic": 11
   },
@@ -125,7 +125,8 @@
     "LeetCode_Longest_Subsequence_With_Prime_Differences_I": true,
     "LeetCode_Toggle_Light_Bulbs": true,
     "LeetCode_Traffic_Signal_Color": true,
-    "LeetCode_Construct_the_Rectangle": true
+    "LeetCode_Construct_the_Rectangle": true,
+    "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true
   },
   "activityHistory": {
     "2026-09-11": 6,
@@ -180,9 +181,10 @@
     "2026-12-25": 1,
     "2026-12-26": 1,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "todayProblems": [
-    "Construct the Rectangle"
+    "Construct the Rectangle",
+    "Minimum Lights to Illuminate a Road"
   ]
 }
