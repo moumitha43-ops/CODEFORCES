@@ -117,3 +117,4 @@
 | 115 | [Construct the Rectangle](./LeetCode/Easy/Construct%20the%20Rectangle) | [LeetCode](https://leetcode.com/problems/construct-the-rectangle/) | Easy | 28 Dec 2026 | 09:54 pm |
 | 116 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 09:59 pm |
 | 117 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 09:50 am |
+| 118 | [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | 02 Jan 2027 | 05:05 pm |
